@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="健康自测图标">
+  <defs>
+    <linearGradient id="sageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#357A61" />
+      <stop offset="55%" stop-color="#2F6B55" />
+      <stop offset="100%" stop-color="#1E4D3B" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="28%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sageBg)" />
+  <rect width="512" height="512" rx="112" fill="url(#topGlow)" />
+  <!-- Subtle clinical hairline ring -->
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="6" />
+  <!-- Minimalist precision vital pulse wave (matches Header brand mark) -->
+  <path
+    d="M112 268 H178 L214 166 L266 346 L310 232 L338 268 H400"
+    fill="none"
+    stroke="#F8FAF9"
+    stroke-width="30"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Quiet botanical wellness accent dot -->
+  <circle cx="384" cy="142" r="16" fill="#C4DCD1" fill-opacity="0.92" />
+</svg>
